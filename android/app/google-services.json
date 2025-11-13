@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "545966516723",
+    "project_id": "blood-app-4dd8b",
+    "storage_bucket": "blood-app-4dd8b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545966516723:android:f2ed54dace2c779d5e8a86",
+        "android_client_info": {
+          "package_name": "com.example.blood_admin_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3zWcjR1vUW_NDSVVOga_Xxyp-4QTWRc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545966516723:android:e678a5e40fbd3dda5e8a86",
+        "android_client_info": {
+          "package_name": "com.example.fanatsyart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3zWcjR1vUW_NDSVVOga_Xxyp-4QTWRc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
